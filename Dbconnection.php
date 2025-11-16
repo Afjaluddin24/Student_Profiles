@@ -1,0 +1,10 @@
+<?php
+  class Dbconnection{
+     public $conn;
+
+     public function __construct()
+     {
+        $this->conn = new PDO("mysql:host=localhost;dbname=studentdb","root","");
+     }
+  }
+?>
